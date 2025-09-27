@@ -72,9 +72,8 @@ The enriched dataset was then used to build the **Dubai Real Estate Intelligence
 ---
 
 ## 📑 Deliverables  
-- `housing_price_dataset.csv` → Raw Dataset  
-- `dubai_housing_cleaning.ipynb` → Jupyter Notebook for cleaning  
-- `dubai_housing_cleaning.py` → Python script (developed by Anmol Dhiman)  
+- `housing_price_dataset.csv` → Raw Dataset   
+- `dubai_housing_cleaning.py` → Python script for cleaning 
 - `dubai_housing_enriched.csv` → Cleaned Dataset (auto-saved inside `my_result/`)  
 - `LabMentix_Week2_Dubai_Housing_Dashboard.pbix` → Power BI Dashboard  
 - `LabMentix_Week2_Insights.pptx` → Insights Presentation (PPT)  
